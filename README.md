@@ -1,4 +1,4 @@
-# NumPy101
+# NumPy Practice Questions
 
 A concise, hands-on introduction to NumPy through daily exercises and solutions.
 
